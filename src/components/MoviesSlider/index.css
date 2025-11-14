@@ -1,0 +1,15 @@
+.slider-container {
+  height: 200px;
+  width: 70vw;
+  padding: 20px;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.heading {
+  font-size: 20px;
+  font-family: roboto;
+  color: #ffffff;
+}

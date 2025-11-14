@@ -1,0 +1,14 @@
+/* Write your CSS here */
+.bg-container {
+  height: 100%;
+  background-color: black;
+}
+
+.prime {
+  height: 24vh;
+  width: 100%;
+}
+.btm-container {
+  padding-top: 40px;
+  padding: 30px;
+}
